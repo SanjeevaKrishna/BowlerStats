@@ -1,0 +1,303 @@
+{
+  "siteInfo": {
+    "siteName": "BowlerFocus Cricket",
+    "tagline": "Where Bowlers Get the Spotlight",
+    "description": "The only cricket website that puts bowlers first. Live and historical bowling stats in beautiful histogram charts.",
+    "twitterHandle": "@bowlerfocus",
+    "logoText": "BF"
+  },
+
+  "currentMatch": {
+    "id": "match-2026-03-27-rcb-srh",
+    "isLive": true,
+    "matchName": "RCB vs SRH",
+    "tournament": "IPL 2026",
+    "venue": "M. Chinnaswamy Stadium, Bengaluru",
+    "date": "2026-03-27",
+    "time": "7:30 PM IST",
+    "status": "In Progress",
+    "result": "",
+    "teamA": {
+      "name": "Royal Challengers Bengaluru",
+      "shortName": "RCB",
+      "color": "#CC0000",
+      "secondaryColor": "#FFD700",
+      "score": "185/6",
+      "overs": "20",
+      "inningsDescription": "RCB Bowled Very Well",
+      "bowlers": [
+        {
+          "id": "b1",
+          "name": "Krunal Pandya",
+          "shortName": "Krunal",
+          "overs": [12, 15, 8],
+          "wickets": [0, 0, 0],
+          "photoFile": "krunal.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b2",
+          "name": "Bhuvneshwar Kumar",
+          "shortName": "Bhuvi",
+          "overs": [12, 8],
+          "wickets": [0, 0],
+          "photoFile": "bhuvi.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b3",
+          "name": "Harshal Patel",
+          "shortName": "Harshal",
+          "overs": [13, 9],
+          "wickets": [1, 0],
+          "photoFile": "harshal.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b4",
+          "name": "Swapnil Singh",
+          "shortName": "Swapnil",
+          "overs": [13, 7],
+          "wickets": [0, 0],
+          "photoFile": "swapnil.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b5",
+          "name": "Vikey Kumar",
+          "shortName": "Vickey",
+          "overs": [13, 10, 8],
+          "wickets": [1, 0, 0],
+          "photoFile": "vickey.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b6",
+          "name": "Mazharul Islam",
+          "shortName": "Hazlema",
+          "overs": [13, 8, 13, 9],
+          "wickets": [1, 0, 0, 1],
+          "photoFile": "hazlema.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b7",
+          "name": "Player 7",
+          "shortName": "P7",
+          "overs": [14, 9, 10],
+          "wickets": [0, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        }
+      ]
+    },
+    "teamB": {
+      "name": "Sunrisers Hyderabad",
+      "shortName": "SRH",
+      "color": "#FF6200",
+      "secondaryColor": "#000000",
+      "score": "178/8",
+      "overs": "20",
+      "inningsDescription": "SRH Made It",
+      "bowlers": [
+        {
+          "id": "b1",
+          "name": "Pat Cummins",
+          "shortName": "Patel",
+          "overs": [14, 8],
+          "wickets": [0, 1],
+          "photoFile": "patcummins.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b2",
+          "name": "Jagdeesh Suchith",
+          "shortName": "Jagdev",
+          "overs": [16, 9],
+          "wickets": [0, 0],
+          "photoFile": "jagdev.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b3",
+          "name": "Harshal Patel (SRH)",
+          "shortName": "Harshal",
+          "overs": [16, 9, 8],
+          "wickets": [0, 1, 0],
+          "photoFile": "harshal_srh.jpg",
+          "photoUploaded": false
+        },
+        {
+          "id": "b4",
+          "name": "Player SRH4",
+          "shortName": "P4",
+          "overs": [9, 8, 6],
+          "wickets": [1, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        },
+        {
+          "id": "b5",
+          "name": "Player SRH5",
+          "shortName": "P5",
+          "overs": [9, 8, 6, 6],
+          "wickets": [1, 0, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        },
+        {
+          "id": "b6",
+          "name": "Player SRH6",
+          "shortName": "P6",
+          "overs": [8, 8, 8],
+          "wickets": [1, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        },
+        {
+          "id": "b7",
+          "name": "Player SRH7",
+          "shortName": "P7",
+          "overs": [14, 10, 12],
+          "wickets": [1, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        },
+        {
+          "id": "b8",
+          "name": "Player SRH8",
+          "shortName": "P8",
+          "overs": [14, 10, 8],
+          "wickets": [1, 0, 0],
+          "photoFile": "",
+          "photoUploaded": false
+        }
+      ]
+    },
+    "poll": {
+      "question": "Who Bowled Best Today?",
+      "options": [
+        "Krunal Pandya",
+        "Bhuvneshwar Kumar",
+        "Harshal Patel",
+        "Swapnil Singh",
+        "Pat Cummins",
+        "Jagdeesh Suchith",
+        "Vickey Kumar",
+        "Mazharul Islam",
+        "Player SRH7",
+        "Player SRH8"
+      ]
+    },
+    "localSponsor": {
+      "show": true,
+      "name": "Sri Venkateswara Electronics",
+      "bannerText": "Best Electronics in Hyderabad - Visit Us Today!",
+      "bannerSubtext": "📍 Dilsukhnagar | 📞 9876543210",
+      "bannerColor": "#1a3a6e",
+      "link": "#"
+    }
+  },
+
+  "previousMatches": [
+    {
+      "id": "match-2026-03-25-mi-csk",
+      "isLive": false,
+      "matchName": "MI vs CSK",
+      "tournament": "IPL 2026",
+      "venue": "Wankhede Stadium, Mumbai",
+      "date": "2026-03-25",
+      "time": "7:30 PM IST",
+      "status": "Completed",
+      "result": "MI won by 14 runs",
+      "teamA": {
+        "name": "Mumbai Indians",
+        "shortName": "MI",
+        "color": "#004BA0",
+        "secondaryColor": "#D4AC0D",
+        "score": "192/4",
+        "overs": "20",
+        "inningsDescription": "MI bowlers dominated with tight lines",
+        "bowlers": [
+          {
+            "id": "b1",
+            "name": "Jasprit Bumrah",
+            "shortName": "Bumrah",
+            "overs": [6, 8, 7, 9],
+            "wickets": [1, 0, 1, 0],
+            "photoFile": "bumrah.jpg",
+            "photoUploaded": false
+          },
+          {
+            "id": "b2",
+            "name": "Hardik Pandya",
+            "shortName": "Hardik",
+            "overs": [10, 12, 8],
+            "wickets": [0, 1, 0],
+            "photoFile": "hardik.jpg",
+            "photoUploaded": false
+          },
+          {
+            "id": "b3",
+            "name": "Piyush Chawla",
+            "shortName": "Chawla",
+            "overs": [14, 11, 9],
+            "wickets": [1, 0, 1],
+            "photoFile": "",
+            "photoUploaded": false
+          }
+        ]
+      },
+      "teamB": {
+        "name": "Chennai Super Kings",
+        "shortName": "CSK",
+        "color": "#F9CD05",
+        "secondaryColor": "#0081E9",
+        "score": "178/7",
+        "overs": "20",
+        "inningsDescription": "CSK fell short despite fighting innings",
+        "bowlers": [
+          {
+            "id": "b1",
+            "name": "Deepak Chahar",
+            "shortName": "D.Chahar",
+            "overs": [8, 12, 10],
+            "wickets": [1, 0, 0],
+            "photoFile": "chahar.jpg",
+            "photoUploaded": false
+          },
+          {
+            "id": "b2",
+            "name": "Ravindra Jadeja",
+            "shortName": "Jadeja",
+            "overs": [6, 9, 11, 8],
+            "wickets": [0, 1, 0, 1],
+            "photoFile": "",
+            "photoUploaded": false
+          },
+          {
+            "id": "b3",
+            "name": "Matheesha Pathirana",
+            "shortName": "Pathirana",
+            "overs": [7, 9, 8],
+            "wickets": [1, 0, 1],
+            "photoFile": "",
+            "photoUploaded": false
+          }
+        ]
+      },
+      "poll": {
+        "question": "Who Bowled Best in MI vs CSK?",
+        "options": ["Jasprit Bumrah", "Hardik Pandya", "Piyush Chawla", "Deepak Chahar", "Ravindra Jadeja", "Matheesha Pathirana", "Other Bowler 1", "Other Bowler 2", "Other Bowler 3", "Other Bowler 4"]
+      },
+      "localSponsor": {
+        "show": true,
+        "name": "Raj Motors",
+        "bannerText": "Raj Motors - Best Car Deals in Town!",
+        "bannerSubtext": "📍 Ameerpet | 📞 9123456789",
+        "bannerColor": "#8B0000",
+        "link": "#"
+      }
+    }
+  ]
+}
